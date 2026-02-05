@@ -2,9 +2,11 @@ x_string = input("For F-C Type 1 And For C-F Type 2:")
 x = float (x_string)
 if (x == 1):
     a_string = input("Type Degrees In Farenheit: ")
-    a = float (x_string)
-    print ("The Degrees In Celsius Is: "(a - 32)*(5/9))
+    a = float (a_string)
+    print ("The Degrees In Celsius Is: ", (a - 32)*(5/9))
 if (x == 2):
     b_string = input("Type Degrees In Celsius: ")
-    b = float (x_string)
-    print ("The Degrees In Farenheit Is: "(b*(5/9)+32))
+    b = float (b_string)
+    print ("The Degrees In Farenheit Is: ", (b*(5/9) + 32))
+if (x != 1, 2):
+    print ("Try Again")
